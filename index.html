@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Thiệp Trung Thu cho Em Gái</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="fireworks"></canvas>
+
+    <main class="container">
+      <header class="hero">
+        <h1>Quà Trung Thu Siêu Xịn Xò 🎑</h1>
+        <p class="subtitle">
+          Tặng em gái đáng yêu — chúc Trung Thu tròn đầy và rực rỡ!
+        </p>
+      </header>
+
+      <section class="card">
+        <div class="moon"></div>
+        <div class="lanterns" aria-hidden="true">
+          <div class="lantern l1"></div>
+          <div class="lantern l2"></div>
+          <div class="lantern l3"></div>
+        </div>
+        <div class="sparkles" aria-hidden="true"></div>
+        <div class="message">
+          <h2 id="recipient">Em gái thân yêu</h2>
+          <p id="wish">
+            Chúc em một Trung Thu lung linh dưới trăng vàng, trái tim luôn ấm
+            áp, mọi ước mơ đều nở hoa. 💛
+          </p>
+          <p class="signed" id="signed">— Từ anh Hải</p>
+        </div>
+      </section>
+
+      <section class="controls">
+        <div class="actions">
+          <button type="button" id="download" class="btn primary">
+            Tải ảnh thiệp
+          </button>
+          <button type="button" id="share" class="btn">Chia sẻ</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>Made with ❤️ — Chúc Trung Thu an yên và hạnh phúc.</small>
+      </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
